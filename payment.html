@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembayaran | Grand Oasis</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="page-payment bg-light">
+
+    <!-- Navigation -->
+    <nav class="navbar dark-nav">
+        <a href="index.html" class="logo">Grand Oasis.</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="villa.html">The Villa</a></li>
+            <li><a href="cafe.html">The Cafe</a></li>
+        </ul>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </nav>
+
+    <div class="section-padding"></div>
+
+    <div class="container">
+        <div class="payment-wrapper fade-up">
+            <div class="payment-summary">
+                <h3>Ringkasan Reservasi</h3>
+                <div class="summary-item">
+                    <span>Tipe Villa</span>
+                    <strong>Deluxe Suite with Pool</strong>
+                </div>
+                <div class="summary-item">
+                    <span>Check-in</span>
+                    <strong>Sesuai Pilihan</strong>
+                </div>
+                <div class="summary-item">
+                    <span>Check-out</span>
+                    <strong>Sesuai Pilihan</strong>
+                </div>
+                <hr class="form-divider" style="margin: 20px 0;">
+                <div class="summary-item total">
+                    <span>Total Pembayaran</span>
+                    <strong>Rp 2.500.000</strong>
+                </div>
+            </div>
+
+            <div class="payment-methods">
+                <h3>Metode Pembayaran</h3>
+                <form id="paymentForm">
+                    <div class="payment-tabs">
+                        <label class="payment-option">
+                            <input type="radio" name="payment_method" value="cc" checked>
+                            <span class="option-box">💳 Kartu Kredit/Debit</span>
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment_method" value="qris">
+                            <span class="option-box">📱 QRIS / E-Wallet</span>
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment_method" value="transfer">
+                            <span class="option-box">🏦 Virtual Account</span>
+                        </label>
+                    </div>
+
+                    <!-- Fake Credit Card Form -->
+                    <div id="cc-form" class="cc-details mt-4">
+                        <div class="form-group">
+                            <label>Nama di Kartu</label>
+                            <input type="text" class="form-control" placeholder="Nama Sesuai Kartu" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Nomor Kartu</label>
+                            <input type="text" class="form-control" placeholder="0000 0000 0000 0000" maxlength="19" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Valid Thru (MM/YY)</label>
+                                <input type="text" class="form-control" placeholder="MM/YY" required>
+                            </div>
+                            <div class="form-group">
+                                <label>CVV</label>
+                                <input type="password" class="form-control" placeholder="***" maxlength="3" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-solid btn-villa w-100 mt-4">Bayar Rp 2.500.000</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Modal Payment -->
+    <div id="paymentModal" class="modal">
+        <div class="modal-content text-center">
+            <div class="modal-icon" style="background: var(--clr-villa);">🎉</div>
+            <h2>Pembayaran Berhasil!</h2>
+            <p>Terima kasih. Bukti reservasi telah dikirim ke WhatsApp dan Email Anda.</p>
+            <a href="index.html" class="btn btn-solid btn-villa mt-4">Kembali ke Beranda</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
